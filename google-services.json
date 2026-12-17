@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "968429405317",
+    "project_id": "love-call-ab63f",
+    "storage_bucket": "love-call-ab63f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968429405317:android:c44c37ef049ef366ee95ec",
+        "android_client_info": {
+          "package_name": "Com.lovecall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAt1RLrgz1TMFCu_GZveOBGub2uE5Xges"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968429405317:android:bbeea0577545ea03ee95ec",
+        "android_client_info": {
+          "package_name": "com.lovecall.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAt1RLrgz1TMFCu_GZveOBGub2uE5Xges"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
